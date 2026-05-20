@@ -1,0 +1,48 @@
+{
+    "user":[
+        {
+  "id": "0001",
+  "name": "David",
+  "email": "David@example.com",
+  "password": "David@example.com"
+},
+        {
+  "id": "0002",
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "password": "john.doe@example.com"
+},
+        {
+  "id": "0003",
+  "name": "Elisa das",
+  "email": "Elisa-das@example.com",
+  "password": "Elisa-das@example.com"
+},
+        {
+  "id": "0004",
+  "name": "Antony",
+  "email": "Antony@example.com",
+  "password": "Antony@example.com"
+},
+        {
+  "id": "0005",
+  "name": "george",
+  "email": "george@example.com",
+  "password": "george@example.com"
+},
+        {
+  "id": "0006",
+  "name": " henry nicole",
+  "email": "henry-nicole@example.com",
+  "password": "henry-nicole@example.com"
+},
+{
+  "id": "0007",
+  "name": "harleen deol",
+  "email": "harleen-deol@example.com",
+  "password": "harleen-deol@example.com"
+}
+
+
+    ]
+}
